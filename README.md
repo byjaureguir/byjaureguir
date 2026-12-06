@@ -4,8 +4,7 @@ Estudio Ingeniería Empresarial en la Universidad del Pacífico (Lima) y constru
 
 ## Proyectos
 
-- **[Recomendador con IA para el catálogo de BaldeCash](https://github.com/byjaureguir/recomendador-ia-catalogo)** · Prácticas en BaldeCash, 2026
-  Buscador en lenguaje natural con Claude Haiku que rankea equipos en stock y convierte las búsquedas sin resultado en leads.
+- **[Recomendador con IA para el catálogo de BaldeCash](https://github.com/byjaureguir/recomendador-ia-catalogo)** (prácticas en BaldeCash, 2026). Buscador en lenguaje natural con Claude Haiku que rankea equipos en stock y convierte las búsquedas sin resultado en leads.
 
 ## Qué estoy construyendo
 
